@@ -20,6 +20,9 @@ http://docker-dns-aws:10000/swagger-ui.html
 * Method: save() 
   * HTTP Method: POST
   * Endpoint: ${context}/skill
+* Method: create(skill) 
+  * HTTP Method: POST
+  * Endpoint: ${context}/skill
 * Method: updateByName(name) 
   * HTTP Method: PUT
   * Endpoint: ${context}/skill/name/${name}
@@ -32,6 +35,12 @@ http://docker-dns-aws:10000/swagger-ui.html
 * Method: delete(name) 
   * HTTP Method: DELETE
   * Endpoint: ${context}/skill/name/${name}
+* Method: deactivateBySkillName(name) { 
+  * HTTP Method: DELETE
+  * Endpoint: ${context}/skill/name/${name}
+* Method: deactivateBySkillId(id) 
+  * HTTP Method: DELETE
+  * Endpoint: ${context}/skill/${id}
 
 ### Skill Type
 * Method: findAll()
@@ -46,21 +55,45 @@ http://docker-dns-aws:10000/swagger-ui.html
 * Method: findAllActive() 
   * HTTP Method: GET
   * Endpoint: ${context}/skillType/active
+* Method: findSkill(name)
+  * HTTP Method: GET
+  * Endpoint: ${context}/skillType/name/${name}
+* Method: findSkill(id) 
+  * HTTP Method: GET
+  * Endpoint: ${context}/skillType/${id}
+* Method: findAllActive() 
+  * HTTP Method: GET
+  * Endpoint: ${context}/skillType/active
+* Method: getSkillTypeBuckets(id)
+  * HTTP Method: GET
+  * Endpoint: ${context}/skillType/getSkillTypeBuckets/{id}
+* Method: getSkillTypeBucketWithWeights(id)
+  * HTTP Method: GET
+  * Endpoint: ${context}/skillType/getSkillType/${id}
 * Method: save() 
   * HTTP Method: POST
   * Endpoint: ${context}/skillType
-* Method: updateByName(name) 
+* Method: create(skillType) 
+  * HTTP Method: POST
+  * Endpoint: ${context}/skillType
+* Method: update(skillType, name) 
   * HTTP Method: PUT
   * Endpoint: ${context}/skillType/name/${name}
-* Method: updateById(id) 
+* Method: update(skillType, id) 
   * HTTP Method: PUT
   * Endpoint: ${context}/skillType/${id}
+* Method: updateSkills(skillTypeName, skillName) 
+  * HTTP Method: PUT
+  * Endpoint: ${context}/skillType/name/${skillTypeName}/skill/name/${skillName}
+* Method: updateSkills(skillTypeId, skillId) 
+  * HTTP Method: PUT
+  * Endpoint: ${context}/${skillTypeId}/skill/${skillId}
 * Method: delete(id) 
   * HTTP Method: DELETE
   * Endpoint: ${context}/skilltype/${id}
 * Method: delete(name) 
   * HTTP Method: DELETE
-  * Endpoint: ${context}/skilltype/${name}
+  * Endpoint: ${context}/skilltype/name/${name}
 
 ## Batch Service Endpoints
 
