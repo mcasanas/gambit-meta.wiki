@@ -150,6 +150,13 @@ Needs to be updated with the new tests found in the staging branch of [gambit-ba
 * skilltype.update.t
 * skilltype.delete.t
 
+**receiving from:**
+* bucket.create.id.t
+
+
+### gambit-question-bucket-service
+**sending to:**
+* bucket.create.id.t
 
 
 
