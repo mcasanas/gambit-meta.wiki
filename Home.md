@@ -20,11 +20,11 @@ Gambit is a RESTful API built upon a microservices architecture. The purpose of 
 ## Best Practices in Microservices
 [Messaging Queues](https://github.com/revalution/gambit-meta/wiki/Messaging-(Kafka))
 ## Gambit Services
-[Gateway Service](https://github.com/revalution/gambit-gateway-service)  
-[Discovery Service](https://github.com/revalution/gambit-discovery-service)  
-[User Service](https://github.com/revalution/gambit-user-service)  
 [Batch Service](https://github.com/revalution/gambit-batch-service)  
-[Skills Service](https://github.com/revalution/gambit-skills-service)
-[Question Service](https://github.com/revalution/gambit-question-service)
-[Question Bucket Service](https://github.com/revalution/gambit-question-bucket-service)
-[Config Service](https://github.com/revalution/gambit-config-server)
+[Config Service](https://github.com/revalution/gambit-config-server)  
+[Discovery Service](https://github.com/revalution/gambit-discovery-service) 
+[Gateway Service](https://github.com/revalution/gambit-gateway-service)      
+[Question Service](https://github.com/revalution/gambit-question-service) 
+[Question Bucket Service](https://github.com/revalution/gambit-question-bucket-service) 
+[Skills Service](https://github.com/revalution/gambit-skills-service)  
+[User Service](https://github.com/revalution/gambit-user-service) 
