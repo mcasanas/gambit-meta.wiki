@@ -35,7 +35,7 @@ http://docker-dns-aws:10000/swagger-ui.html
 * Method: delete(name) 
   * HTTP Method: DELETE
   * Endpoint: ${context}/skill/name/${name}
-* Method: deactivateBySkillName(name) { 
+* Method: deactivateBySkillName(name) 
   * HTTP Method: DELETE
   * Endpoint: ${context}/skill/name/${name}
 * Method: deactivateBySkillId(id) 
@@ -66,7 +66,7 @@ http://docker-dns-aws:10000/swagger-ui.html
   * Endpoint: ${context}/skillType/active
 * Method: getSkillTypeBuckets(id)
   * HTTP Method: GET
-  * Endpoint: ${context}/skillType/getSkillTypeBuckets/{id}
+  * Endpoint: ${context}/skillType/getSkillTypeBuckets/${id}
 * Method: getSkillTypeBucketWithWeights(id)
   * HTTP Method: GET
   * Endpoint: ${context}/skillType/getSkillType/${id}
@@ -114,7 +114,7 @@ http://docker-dns-aws:10000/swagger-ui.html
   * Endpoint: ${context}/batches
 * Method: delete(id) 
   * HTTP Method: DELETE
-  * Endpoint: ${context}/batches/{id}
+  * Endpoint: ${context}/batches/${id}
 
 ## User Service Endpoints
 
@@ -264,13 +264,13 @@ http://docker-dns-aws:10000/swagger-ui.html
 ### Question
 * Method: getBucketQuestions(bucketId)
   * HTTP Method: GET
-  * Endpoint: ${context}/questions/bucket/{bucketId}
+  * Endpoint: ${context}/questions/bucket/${bucketId}
 * Method: getAllTags()
   * HTTP Method: GET
   * Endpoint: ${context}/questions/tags
 * Method: getTagsByQuestionId(id)
   * HTTP Method: GET
-  * Endpoint: ${context}/questions/tags/question/{id}
+  * Endpoint: ${context}/questions/tags/question/${id}
 * Method: createQuestion(question)
   * HTTP Method: POST
   * Endpoint: ${context}/questions
@@ -285,10 +285,10 @@ http://docker-dns-aws:10000/swagger-ui.html
   * Endpoint: ${context}/questions
 * Method: activateQuestion(id)
   * HTTP Method: PUT
-  * Endpoint: ${context}/questions/{id}/activate
+  * Endpoint: ${context}/questions/${id}/activate
 * Method: deactivateQuestion(id)
   * HTTP Method: PUT
-  * Endpoint: ${context}/questions/{id}/deactivate
+  * Endpoint: ${context}/questions/${id}/deactivate
 
 ## Question Bucket Service Endpoints
 
@@ -298,7 +298,7 @@ http://docker-dns-aws:10000/swagger-ui.html
   * Endpoint: ${context}/buckets
 * Method: getBucketByBucketId(id)
   * HTTP Method: GET
-  * Endpoint: ${context}/buckets/{id}
+  * Endpoint: ${context}/buckets/${id}
 * Method: createNewBucket(bucket)
   * HTTP Method: POST
   * Endpoint: ${context}/buckets
