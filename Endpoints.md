@@ -225,3 +225,51 @@ http://docker-dns-aws:10000/swagger-ui.html
 * Method: postRoom()
   * HTTP Method: POST
   * Endpoint: ${this.context}/unavailabilities/
+
+## Question Service Endpoints
+
+### Question
+* Method: getBucketQuestions(bucketId)
+  * HTTP Method: GET
+  * Endpoint: ${context}/questions/bucket/{bucketId}
+* Method: getAllTags()
+  * HTTP Method: GET
+  * Endpoint: ${context}/questions/tags
+* Method: getTagsByQuestionId(id)
+  * HTTP Method: GET
+  * Endpoint: ${context}/questions/tags/question/{id}
+* Method: createQuestion(question)
+  * HTTP Method: POST
+  * Endpoint: ${context}/questions
+* Method: filterQuestions(skillTypeTag)
+  * HTTP Method: POST
+  * Endpoint: ${context}/questions/filter
+* Method: createNewTag(tag)
+  * HTTP Method: POST
+  * Endpoint: ${context}/questions/tags
+* Method: updateQuestion(questionTag)
+  * HTTP Method: PUT
+  * Endpoint: ${context}/questions
+* Method: activateQuestion(id)
+  * HTTP Method: PUT
+  * Endpoint: ${context}/questions/{id}/activate
+* Method: deactivateQuestion(id)
+  * HTTP Method: PUT
+  * Endpoint: ${context}/questions/{id}/deactivate
+
+## Question Bucket Service Endpoints
+
+### Question Bucket
+* Method: getAllBuckets()
+  * HTTP Method: GET
+  * Endpoint: ${context}/buckets
+* Method: getBucketByBucketId(id)
+  * HTTP Method: GET
+  * Endpoint: ${context}/buckets/{id}
+* Method: createNewBucket(bucket)
+  * HTTP Method: POST
+  * Endpoint: ${context}/buckets
+* Method: updateBucket(bucket)
+  * HTTP Method: PUT
+  * Endpoint: ${context}/buckets
+
